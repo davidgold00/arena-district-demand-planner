@@ -1,0 +1,1375 @@
+{
+  "data": {
+    "complete_both_hours": 13099,
+    "crosscheck_receipts": [
+      {
+        "season": 22,
+        "sha256_canonical": "3db9e3be3f1d80cbfc3c80e3c6b3462e618db47b1f472a731c445c77b921888e",
+        "url": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/teams/nyr/schedule?season=2023&seasontype=2"
+      },
+      {
+        "season": 24,
+        "sha256_canonical": "dc16a5ca36a3512d2adcd7ee177d091b51ede73cb178894687810473497116cb",
+        "url": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/teams/nyr/schedule?season=2025&seasontype=2"
+      }
+    ],
+    "mta_receipts": [
+      {
+        "rows": 2928,
+        "sha256_canonical": "9732298f217f90a74987516b1aa5a4ba4aef9693db5dcf06f3dcd0b6bf9be503",
+        "source": "https://data.ny.gov/resource/wujg-7c2s.json?%24select=transit_timestamp%2Cstation_complex_id%2Csum%28ridership%29+as+entries%2Ccount%28%2A%29+as+rows&%24where=station_complex_id+in+%28%27164%27%2C%27318%27%29+AND+transit_timestamp+%3E%3D+%272022-08-01T00%3A00%3A00%27+AND+transit_timestamp+%3C+%272022-10-01T00%3A00%3A00%27&%24group=transit_timestamp%2Cstation_complex_id&%24order=transit_timestamp%2Cstation_complex_id&%24limit=50000"
+      },
+      {
+        "rows": 10174,
+        "sha256_canonical": "dc61ae2be8abe15f511ffbd6f03db720cf74d2c5f3c4276b013b04190fbf7c71",
+        "source": "https://data.ny.gov/resource/wujg-7c2s.json?%24select=transit_timestamp%2Cstation_complex_id%2Csum%28ridership%29+as+entries%2Ccount%28%2A%29+as+rows&%24where=station_complex_id+in+%28%27164%27%2C%27318%27%29+AND+transit_timestamp+%3E%3D+%272022-10-01T00%3A00%3A00%27+AND+transit_timestamp+%3C+%272023-05-01T00%3A00%3A00%27&%24group=transit_timestamp%2Cstation_complex_id&%24order=transit_timestamp%2Cstation_complex_id&%24limit=50000"
+      },
+      {
+        "rows": 2924,
+        "sha256_canonical": "801eb681928da5e1ead642f8a907291b18f77e588f220c88194441e7b30ae367",
+        "source": "https://data.ny.gov/resource/wujg-7c2s.json?%24select=transit_timestamp%2Cstation_complex_id%2Csum%28ridership%29+as+entries%2Ccount%28%2A%29+as+rows&%24where=station_complex_id+in+%28%27164%27%2C%27318%27%29+AND+transit_timestamp+%3E%3D+%272024-08-01T00%3A00%3A00%27+AND+transit_timestamp+%3C+%272024-10-01T00%3A00%3A00%27&%24group=transit_timestamp%2Cstation_complex_id&%24order=transit_timestamp%2Cstation_complex_id&%24limit=50000"
+      },
+      {
+        "rows": 4416,
+        "sha256_canonical": "c6cada3c9811e55e6ffedd8913362d75099a115176046b9e6267f34bb367be9b",
+        "source": "https://data.ny.gov/resource/wujg-7c2s.json?%24select=transit_timestamp%2Cstation_complex_id%2Csum%28ridership%29+as+entries%2Ccount%28%2A%29+as+rows&%24where=station_complex_id+in+%28%27164%27%2C%27318%27%29+AND+transit_timestamp+%3E%3D+%272024-10-01T00%3A00%3A00%27+AND+transit_timestamp+%3C+%272025-01-01T00%3A00%3A00%27&%24group=transit_timestamp%2Cstation_complex_id&%24order=transit_timestamp%2Cstation_complex_id&%24limit=50000"
+      },
+      {
+        "rows": 5760,
+        "sha256_canonical": "8969fb8126d4d777c79e3509baf9ac3b43bd99625e3a5faf6a652c2725e00da2",
+        "source": "https://data.ny.gov/resource/5wq4-mkjj.json?%24select=transit_timestamp%2Cstation_complex_id%2Csum%28ridership%29+as+entries%2Ccount%28%2A%29+as+rows&%24where=station_complex_id+in+%28%27164%27%2C%27318%27%29+AND+transit_timestamp+%3E%3D+%272025-01-01T00%3A00%3A00%27+AND+transit_timestamp+%3C+%272025-05-01T00%3A00%3A00%27&%24group=transit_timestamp%2Cstation_complex_id&%24order=transit_timestamp%2Cstation_complex_id&%24limit=50000"
+      }
+    ],
+    "schedule_crosscheck_mismatches": 4,
+    "schedule_home_games": 82,
+    "schedule_receipts": [
+      {
+        "page": 40,
+        "season": 22,
+        "sha256": "33ee0afc44b265895994a960a1a906dcf1158773f2fbc4fe3096927775c20c89",
+        "url": "https://media.nhl.com/site/vasset/public/attachments/2022/07/16302/2022-23%20NHL%20Regular%20Season%20Schedule%20%28by%20Club%29.pdf"
+      },
+      {
+        "page": 37,
+        "season": 24,
+        "sha256": "4eb08ff6c6e30d8ee83a9b88503f899e0718bf55a8ce14b0d8755050a46ad37c",
+        "url": "https://media.nhl.com/site/vasset/public/attachments/2024/07/18238/2024-25%20NHL%20Regular%20Season%20Schedule%20%28By%20Club%29.pdf"
+      }
+    ],
+    "station_hour_rows": 26202,
+    "unique_local_hours": 13103
+  },
+  "event_residual_weekday": [
+    0.034753180272341276,
+    0.045196774985047795,
+    0.4776043171672047,
+    0.04891586976257881
+  ],
+  "event_residual_weekend": [
+    0.05193171822699537,
+    0.04203476727424874,
+    0.42630622241044996,
+    0.09928351893233175
+  ],
+  "exclusions": {
+    "outside_evening_window": 8
+  },
+  "holdout": {
+    "baseline_entries": 327589,
+    "challenger_entries": 326021,
+    "days": 34,
+    "different_windows": 17,
+    "gate_met": false,
+    "hours": 68,
+    "month_bootstrap_ci95": [
+      -0.013738162100765786,
+      0.0005129651809052248
+    ],
+    "months": 7,
+    "relative_gain": -0.0047864855047025385
+  },
+  "review_cases": [
+    {
+      "baseline_entries": 9718,
+      "baseline_forecast": [
+        4599.0,
+        3561.0,
+        3098.0,
+        2993.4285714285716
+      ],
+      "baseline_window": [
+        "2024-10-12T19:00",
+        "2024-10-12T20:00"
+      ],
+      "candidate_hours": [
+        "2024-10-12T19:00",
+        "2024-10-12T20:00",
+        "2024-10-12T21:00",
+        "2024-10-12T22:00"
+      ],
+      "challenger_entries": 9718,
+      "challenger_forecast": [
+        4837.833972125952,
+        3710.6858062635997,
+        4418.696677027574,
+        3290.626693672583
+      ],
+      "challenger_window": [
+        "2024-10-12T19:00",
+        "2024-10-12T20:00"
+      ],
+      "crosscheck_scheduled": "2024-10-12T19:00",
+      "crosscheck_source": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/teams/nyr/schedule?season=2025&seasontype=2",
+      "opponent": "Utah",
+      "page": 37,
+      "same_time": true,
+      "scheduled": "2024-10-12T19:00",
+      "source": "https://media.nhl.com/site/vasset/public/attachments/2024/07/18238/2024-25%20NHL%20Regular%20Season%20Schedule%20%28By%20Club%29.pdf"
+    },
+    {
+      "baseline_entries": 9467,
+      "baseline_forecast": [
+        4977.714285714285,
+        3887.8571428571427,
+        3134.0,
+        2235.0
+      ],
+      "baseline_window": [
+        "2024-10-14T19:00",
+        "2024-10-14T20:00"
+      ],
+      "candidate_hours": [
+        "2024-10-14T19:00",
+        "2024-10-14T20:00",
+        "2024-10-14T21:00",
+        "2024-10-14T22:00"
+      ],
+      "challenger_entries": 9467,
+      "challenger_forecast": [
+        5150.705687629923,
+        4063.5757473168674,
+        4630.811930002019,
+        2344.326968919364
+      ],
+      "challenger_window": [
+        "2024-10-14T19:00",
+        "2024-10-14T20:00"
+      ],
+      "crosscheck_scheduled": "2024-10-14T19:00",
+      "crosscheck_source": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/teams/nyr/schedule?season=2025&seasontype=2",
+      "opponent": "Detroit",
+      "page": 37,
+      "same_time": true,
+      "scheduled": "2024-10-14T19:00",
+      "source": "https://media.nhl.com/site/vasset/public/attachments/2024/07/18238/2024-25%20NHL%20Regular%20Season%20Schedule%20%28By%20Club%29.pdf"
+    },
+    {
+      "baseline_entries": 11065,
+      "baseline_forecast": [
+        5822.333333333333,
+        4212.333333333333,
+        3676.222222222222,
+        2647.1111111111113
+      ],
+      "baseline_window": [
+        "2024-10-24T19:00",
+        "2024-10-24T20:00"
+      ],
+      "candidate_hours": [
+        "2024-10-24T19:00",
+        "2024-10-24T20:00",
+        "2024-10-24T21:00",
+        "2024-10-24T22:00"
+      ],
+      "challenger_entries": 11065,
+      "challenger_forecast": [
+        6024.677933272328,
+        4402.717215162015,
+        5432.0018264215705,
+        2776.596853469298
+      ],
+      "challenger_window": [
+        "2024-10-24T19:00",
+        "2024-10-24T20:00"
+      ],
+      "crosscheck_scheduled": "2024-10-24T19:00",
+      "crosscheck_source": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/teams/nyr/schedule?season=2025&seasontype=2",
+      "opponent": "Florida",
+      "page": 37,
+      "same_time": true,
+      "scheduled": "2024-10-24T19:00",
+      "source": "https://media.nhl.com/site/vasset/public/attachments/2024/07/18238/2024-25%20NHL%20Regular%20Season%20Schedule%20%28By%20Club%29.pdf"
+    },
+    {
+      "baseline_entries": 10949,
+      "baseline_forecast": [
+        4647.111111111111,
+        3631.6666666666665,
+        3297.6666666666665,
+        3333.1111111111113
+      ],
+      "baseline_window": [
+        "2024-10-26T19:00",
+        "2024-10-26T20:00"
+      ],
+      "candidate_hours": [
+        "2024-10-26T19:00",
+        "2024-10-26T20:00",
+        "2024-10-26T21:00",
+        "2024-10-26T22:00"
+      ],
+      "challenger_entries": 10949,
+      "challenger_forecast": [
+        4888.443575902873,
+        3784.3229298176466,
+        4703.482486102193,
+        3664.0341112146766
+      ],
+      "challenger_window": [
+        "2024-10-26T19:00",
+        "2024-10-26T20:00"
+      ],
+      "crosscheck_scheduled": "2024-10-26T19:00",
+      "crosscheck_source": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/teams/nyr/schedule?season=2025&seasontype=2",
+      "opponent": "Anaheim",
+      "page": 37,
+      "same_time": true,
+      "scheduled": "2024-10-26T19:00",
+      "source": "https://media.nhl.com/site/vasset/public/attachments/2024/07/18238/2024-25%20NHL%20Regular%20Season%20Schedule%20%28By%20Club%29.pdf"
+    },
+    {
+      "baseline_entries": 11260,
+      "baseline_forecast": [
+        5486.555555555556,
+        4190.222222222223,
+        3485.4444444444443,
+        3629.4444444444443
+      ],
+      "baseline_window": [
+        "2024-11-01T19:00",
+        "2024-11-01T20:00"
+      ],
+      "candidate_hours": [
+        "2024-11-01T19:00",
+        "2024-11-01T20:00",
+        "2024-11-01T21:00",
+        "2024-11-01T22:00"
+      ],
+      "challenger_entries": 11260,
+      "challenger_forecast": [
+        5677.230809851993,
+        4379.606753137347,
+        5150.10775835756,
+        3806.9818761994043
+      ],
+      "challenger_window": [
+        "2024-11-01T19:00",
+        "2024-11-01T20:00"
+      ],
+      "crosscheck_scheduled": "2024-11-01T19:00",
+      "crosscheck_source": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/teams/nyr/schedule?season=2025&seasontype=2",
+      "opponent": "Ottawa",
+      "page": 37,
+      "same_time": true,
+      "scheduled": "2024-11-01T19:00",
+      "source": "https://media.nhl.com/site/vasset/public/attachments/2024/07/18238/2024-25%20NHL%20Regular%20Season%20Schedule%20%28By%20Club%29.pdf"
+    },
+    {
+      "baseline_entries": 10644,
+      "baseline_forecast": [
+        5841.666666666667,
+        4306.444444444444,
+        3735.1111111111113,
+        2803.8888888888887
+      ],
+      "baseline_window": [
+        "2024-11-07T19:00",
+        "2024-11-07T20:00"
+      ],
+      "candidate_hours": [
+        "2024-11-07T19:00",
+        "2024-11-07T20:00",
+        "2024-11-07T21:00",
+        "2024-11-07T22:00"
+      ],
+      "challenger_entries": 10644,
+      "challenger_forecast": [
+        6044.683161424261,
+        4501.081844985609,
+        5519.016302876973,
+        2941.0435526065194
+      ],
+      "challenger_window": [
+        "2024-11-07T19:00",
+        "2024-11-07T20:00"
+      ],
+      "crosscheck_scheduled": "2024-11-07T19:00",
+      "crosscheck_source": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/teams/nyr/schedule?season=2025&seasontype=2",
+      "opponent": "Buffalo",
+      "page": 37,
+      "same_time": true,
+      "scheduled": "2024-11-07T19:00",
+      "source": "https://media.nhl.com/site/vasset/public/attachments/2024/07/18238/2024-25%20NHL%20Regular%20Season%20Schedule%20%28By%20Club%29.pdf"
+    },
+    {
+      "baseline_entries": 9648,
+      "baseline_forecast": [
+        5643.777777777777,
+        4228.222222222223,
+        3889.4444444444443,
+        2929.3333333333335
+      ],
+      "baseline_window": [
+        "2024-11-12T19:00",
+        "2024-11-12T20:00"
+      ],
+      "candidate_hours": [
+        "2024-11-12T19:00",
+        "2024-11-12T20:00",
+        "2024-11-12T21:00",
+        "2024-11-12T22:00"
+      ],
+      "challenger_entries": 9648,
+      "challenger_forecast": [
+        5839.917004305922,
+        4419.324230586779,
+        5747.059902493111,
+        3072.624221157848
+      ],
+      "challenger_window": [
+        "2024-11-12T19:00",
+        "2024-11-12T20:00"
+      ],
+      "crosscheck_scheduled": "2024-11-12T19:00",
+      "crosscheck_source": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/teams/nyr/schedule?season=2025&seasontype=2",
+      "opponent": "Winnipeg",
+      "page": 37,
+      "same_time": true,
+      "scheduled": "2024-11-12T19:00",
+      "source": "https://media.nhl.com/site/vasset/public/attachments/2024/07/18238/2024-25%20NHL%20Regular%20Season%20Schedule%20%28By%20Club%29.pdf"
+    },
+    {
+      "baseline_entries": 10658,
+      "baseline_forecast": [
+        5990.555555555556,
+        4345.333333333333,
+        3789.8888888888887,
+        3345.3333333333335
+      ],
+      "baseline_window": [
+        "2024-11-14T19:00",
+        "2024-11-14T20:00"
+      ],
+      "candidate_hours": [
+        "2024-11-14T19:00",
+        "2024-11-14T20:00",
+        "2024-11-14T21:00",
+        "2024-11-14T22:00"
+      ],
+      "challenger_entries": 10658,
+      "challenger_forecast": [
+        6198.7464127092535,
+        4541.728386235027,
+        5599.956183806242,
+        3508.9732229790807
+      ],
+      "challenger_window": [
+        "2024-11-14T19:00",
+        "2024-11-14T20:00"
+      ],
+      "crosscheck_scheduled": "2024-11-14T19:00",
+      "crosscheck_source": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/teams/nyr/schedule?season=2025&seasontype=2",
+      "opponent": "San Jose",
+      "page": 37,
+      "same_time": true,
+      "scheduled": "2024-11-14T19:00",
+      "source": "https://media.nhl.com/site/vasset/public/attachments/2024/07/18238/2024-25%20NHL%20Regular%20Season%20Schedule%20%28By%20Club%29.pdf"
+    },
+    {
+      "baseline_entries": 8977,
+      "baseline_forecast": [
+        5319.777777777777,
+        3982.8888888888887,
+        3520.8888888888887,
+        3511.5555555555557
+      ],
+      "baseline_window": [
+        "2024-11-25T19:00",
+        "2024-11-25T20:00"
+      ],
+      "candidate_hours": [
+        "2024-11-25T19:00",
+        "2024-11-25T20:00",
+        "2024-11-25T21:00",
+        "2024-11-25T22:00"
+      ],
+      "challenger_entries": 8977,
+      "challenger_forecast": [
+        5504.656973897684,
+        4162.902621790447,
+        5202.480622488264,
+        3683.3263497751714
+      ],
+      "challenger_window": [
+        "2024-11-25T19:00",
+        "2024-11-25T20:00"
+      ],
+      "crosscheck_scheduled": "2024-11-25T19:00",
+      "crosscheck_source": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/teams/nyr/schedule?season=2025&seasontype=2",
+      "opponent": "St. Louis",
+      "page": 37,
+      "same_time": true,
+      "scheduled": "2024-11-25T19:00",
+      "source": "https://media.nhl.com/site/vasset/public/attachments/2024/07/18238/2024-25%20NHL%20Regular%20Season%20Schedule%20%28By%20Club%29.pdf"
+    },
+    {
+      "baseline_entries": 9832,
+      "baseline_forecast": [
+        5281.0,
+        3916.222222222222,
+        3424.222222222222,
+        3621.3333333333335
+      ],
+      "baseline_window": [
+        "2024-12-02T19:00",
+        "2024-12-02T20:00"
+      ],
+      "candidate_hours": [
+        "2024-12-02T19:00",
+        "2024-12-02T20:00",
+        "2024-12-02T21:00",
+        "2024-12-02T22:00"
+      ],
+      "challenger_entries": 9832,
+      "challenger_forecast": [
+        5464.531545018234,
+        4093.2228367914436,
+        5059.645538495434,
+        3798.4740030335524
+      ],
+      "challenger_window": [
+        "2024-12-02T19:00",
+        "2024-12-02T20:00"
+      ],
+      "crosscheck_scheduled": "2024-12-02T19:00",
+      "crosscheck_source": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/teams/nyr/schedule?season=2025&seasontype=2",
+      "opponent": "New Jersey",
+      "page": 37,
+      "same_time": true,
+      "scheduled": "2024-12-02T19:00",
+      "source": "https://media.nhl.com/site/vasset/public/attachments/2024/07/18238/2024-25%20NHL%20Regular%20Season%20Schedule%20%28By%20Club%29.pdf"
+    },
+    {
+      "baseline_entries": 11484,
+      "baseline_forecast": [
+        6065.888888888889,
+        4566.888888888889,
+        4270.333333333333,
+        4632.0
+      ],
+      "baseline_window": [
+        "2024-12-06T19:00",
+        "2024-12-06T20:00"
+      ],
+      "candidate_hours": [
+        "2024-12-06T19:00",
+        "2024-12-06T20:00",
+        "2024-12-06T21:00",
+        "2024-12-06T22:00"
+      ],
+      "challenger_entries": 11091,
+      "challenger_forecast": [
+        6276.697818956436,
+        4773.297538381715,
+        6309.862969076353,
+        4858.578308740265
+      ],
+      "challenger_window": [
+        "2024-12-06T21:00",
+        "2024-12-06T22:00"
+      ],
+      "crosscheck_scheduled": "2024-12-06T19:30",
+      "crosscheck_source": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/teams/nyr/schedule?season=2025&seasontype=2",
+      "opponent": "Pittsburgh",
+      "page": 37,
+      "same_time": false,
+      "scheduled": "2024-12-06T19:00",
+      "source": "https://media.nhl.com/site/vasset/public/attachments/2024/07/18238/2024-25%20NHL%20Regular%20Season%20Schedule%20%28By%20Club%29.pdf"
+    },
+    {
+      "baseline_entries": 9295,
+      "baseline_forecast": [
+        5259.444444444444,
+        3919.222222222222,
+        3417.3333333333335,
+        3642.0
+      ],
+      "baseline_window": [
+        "2024-12-09T19:00",
+        "2024-12-09T20:00"
+      ],
+      "candidate_hours": [
+        "2024-12-09T19:00",
+        "2024-12-09T20:00",
+        "2024-12-09T21:00",
+        "2024-12-09T22:00"
+      ],
+      "challenger_entries": 9295,
+      "challenger_forecast": [
+        5442.226865354586,
+        4096.358427116398,
+        5049.466486532728,
+        3820.151597675312
+      ],
+      "challenger_window": [
+        "2024-12-09T19:00",
+        "2024-12-09T20:00"
+      ],
+      "crosscheck_scheduled": "2024-12-09T19:00",
+      "crosscheck_source": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/teams/nyr/schedule?season=2025&seasontype=2",
+      "opponent": "Chicago",
+      "page": 37,
+      "same_time": true,
+      "scheduled": "2024-12-09T19:00",
+      "source": "https://media.nhl.com/site/vasset/public/attachments/2024/07/18238/2024-25%20NHL%20Regular%20Season%20Schedule%20%28By%20Club%29.pdf"
+    },
+    {
+      "baseline_entries": 8819,
+      "baseline_forecast": [
+        6118.222222222223,
+        4516.555555555556,
+        4934.111111111111,
+        4167.777777777777
+      ],
+      "baseline_window": [
+        "2025-01-02T19:00",
+        "2025-01-02T20:00"
+      ],
+      "candidate_hours": [
+        "2025-01-02T19:00",
+        "2025-01-02T20:00",
+        "2025-01-02T21:00",
+        "2025-01-02T22:00"
+      ],
+      "challenger_entries": 8961,
+      "challenger_forecast": [
+        6330.849902057356,
+        4720.689300707467,
+        7290.663879160451,
+        4371.648252754926
+      ],
+      "challenger_window": [
+        "2025-01-02T20:00",
+        "2025-01-02T21:00"
+      ],
+      "crosscheck_scheduled": "2025-01-02T19:00",
+      "crosscheck_source": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/teams/nyr/schedule?season=2025&seasontype=2",
+      "opponent": "Boston",
+      "page": 37,
+      "same_time": true,
+      "scheduled": "2025-01-02T19:00",
+      "source": "https://media.nhl.com/site/vasset/public/attachments/2024/07/18238/2024-25%20NHL%20Regular%20Season%20Schedule%20%28By%20Club%29.pdf"
+    },
+    {
+      "baseline_entries": 8700,
+      "baseline_forecast": [
+        5797.666666666667,
+        4203.444444444444,
+        4193.777777777777,
+        3768.4444444444443
+      ],
+      "baseline_window": [
+        "2025-01-07T19:00",
+        "2025-01-07T20:00"
+      ],
+      "candidate_hours": [
+        "2025-01-07T19:00",
+        "2025-01-07T20:00",
+        "2025-01-07T21:00",
+        "2025-01-07T22:00"
+      ],
+      "challenger_entries": 8532,
+      "challenger_forecast": [
+        5999.154021492278,
+        4393.4265771621485,
+        6196.744149684329,
+        3952.7811820964025
+      ],
+      "challenger_window": [
+        "2025-01-07T20:00",
+        "2025-01-07T21:00"
+      ],
+      "crosscheck_scheduled": "2025-01-07T19:00",
+      "crosscheck_source": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/teams/nyr/schedule?season=2025&seasontype=2",
+      "opponent": "Dallas",
+      "page": 37,
+      "same_time": true,
+      "scheduled": "2025-01-07T19:00",
+      "source": "https://media.nhl.com/site/vasset/public/attachments/2024/07/18238/2024-25%20NHL%20Regular%20Season%20Schedule%20%28By%20Club%29.pdf"
+    },
+    {
+      "baseline_entries": 8905,
+      "baseline_forecast": [
+        6273.777777777777,
+        4594.333333333333,
+        5078.222222222223,
+        4238.0
+      ],
+      "baseline_window": [
+        "2025-01-09T19:00",
+        "2025-01-09T20:00"
+      ],
+      "candidate_hours": [
+        "2025-01-09T19:00",
+        "2025-01-09T20:00",
+        "2025-01-09T21:00",
+        "2025-01-09T22:00"
+      ],
+      "challenger_entries": 8926,
+      "challenger_forecast": [
+        6491.811507877497,
+        4801.982383206304,
+        7503.603079089992,
+        4445.305456053809
+      ],
+      "challenger_window": [
+        "2025-01-09T20:00",
+        "2025-01-09T21:00"
+      ],
+      "crosscheck_scheduled": "2025-01-09T19:00",
+      "crosscheck_source": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/teams/nyr/schedule?season=2025&seasontype=2",
+      "opponent": "New Jersey",
+      "page": 37,
+      "same_time": true,
+      "scheduled": "2025-01-09T19:00",
+      "source": "https://media.nhl.com/site/vasset/public/attachments/2024/07/18238/2024-25%20NHL%20Regular%20Season%20Schedule%20%28By%20Club%29.pdf"
+    },
+    {
+      "baseline_entries": 8149,
+      "baseline_forecast": [
+        5644.777777777777,
+        4619.777777777777,
+        4095.222222222222,
+        4335.222222222223
+      ],
+      "baseline_window": [
+        "2025-01-18T19:00",
+        "2025-01-18T20:00"
+      ],
+      "candidate_hours": [
+        "2025-01-18T19:00",
+        "2025-01-18T20:00",
+        "2025-01-18T21:00",
+        "2025-01-18T22:00"
+      ],
+      "challenger_entries": 8149,
+      "challenger_forecast": [
+        5937.920786787338,
+        4813.969061525412,
+        5841.0409377091055,
+        4765.638339798088
+      ],
+      "challenger_window": [
+        "2025-01-18T19:00",
+        "2025-01-18T20:00"
+      ],
+      "crosscheck_scheduled": "2025-01-18T19:00",
+      "crosscheck_source": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/teams/nyr/schedule?season=2025&seasontype=2",
+      "opponent": "Columbus",
+      "page": 37,
+      "same_time": true,
+      "scheduled": "2025-01-18T19:00",
+      "source": "https://media.nhl.com/site/vasset/public/attachments/2024/07/18238/2024-25%20NHL%20Regular%20Season%20Schedule%20%28By%20Club%29.pdf"
+    },
+    {
+      "baseline_entries": 8558,
+      "baseline_forecast": [
+        5567.666666666667,
+        4007.6666666666665,
+        3889.4444444444443,
+        3337.0
+      ],
+      "baseline_window": [
+        "2025-01-21T19:00",
+        "2025-01-21T20:00"
+      ],
+      "candidate_hours": [
+        "2025-01-21T19:00",
+        "2025-01-21T20:00",
+        "2025-01-21T21:00",
+        "2025-01-21T22:00"
+      ],
+      "challenger_entries": 8558,
+      "challenger_forecast": [
+        5761.160790029639,
+        4188.800275215076,
+        5747.059902493111,
+        3500.232257397726
+      ],
+      "challenger_window": [
+        "2025-01-21T19:00",
+        "2025-01-21T20:00"
+      ],
+      "crosscheck_scheduled": "2025-01-21T19:00",
+      "crosscheck_source": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/teams/nyr/schedule?season=2025&seasontype=2",
+      "opponent": "Ottawa",
+      "page": 37,
+      "same_time": true,
+      "scheduled": "2025-01-21T19:00",
+      "source": "https://media.nhl.com/site/vasset/public/attachments/2024/07/18238/2024-25%20NHL%20Regular%20Season%20Schedule%20%28By%20Club%29.pdf"
+    },
+    {
+      "baseline_entries": 10132,
+      "baseline_forecast": [
+        6192.666666666667,
+        4533.888888888889,
+        4819.333333333333,
+        4038.222222222222
+      ],
+      "baseline_window": [
+        "2025-01-23T19:00",
+        "2025-01-23T20:00"
+      ],
+      "candidate_hours": [
+        "2025-01-23T19:00",
+        "2025-01-23T20:00",
+        "2025-01-23T21:00",
+        "2025-01-23T22:00"
+      ],
+      "challenger_entries": 10196,
+      "challenger_forecast": [
+        6407.881527699853,
+        4738.806044807207,
+        7121.067739201148,
+        4235.755374516796
+      ],
+      "challenger_window": [
+        "2025-01-23T20:00",
+        "2025-01-23T21:00"
+      ],
+      "crosscheck_scheduled": "2025-01-23T19:00",
+      "crosscheck_source": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/teams/nyr/schedule?season=2025&seasontype=2",
+      "opponent": "Philadelphia",
+      "page": 37,
+      "same_time": true,
+      "scheduled": "2025-01-23T19:00",
+      "source": "https://media.nhl.com/site/vasset/public/attachments/2024/07/18238/2024-25%20NHL%20Regular%20Season%20Schedule%20%28By%20Club%29.pdf"
+    },
+    {
+      "baseline_entries": 9185,
+      "baseline_forecast": [
+        5523.222222222223,
+        4032.1111111111113,
+        3971.6666666666665,
+        3369.222222222222
+      ],
+      "baseline_window": [
+        "2025-01-28T19:00",
+        "2025-01-28T20:00"
+      ],
+      "candidate_hours": [
+        "2025-01-28T19:00",
+        "2025-01-28T20:00",
+        "2025-01-28T21:00",
+        "2025-01-28T22:00"
+      ],
+      "challenger_entries": 9320,
+      "challenger_forecast": [
+        5715.171759795313,
+        4214.349529714711,
+        5868.551813015748,
+        3534.030657645631
+      ],
+      "challenger_window": [
+        "2025-01-28T20:00",
+        "2025-01-28T21:00"
+      ],
+      "crosscheck_scheduled": "2025-01-28T19:00",
+      "crosscheck_source": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/teams/nyr/schedule?season=2025&seasontype=2",
+      "opponent": "Carolina",
+      "page": 37,
+      "same_time": true,
+      "scheduled": "2025-01-28T19:00",
+      "source": "https://media.nhl.com/site/vasset/public/attachments/2024/07/18238/2024-25%20NHL%20Regular%20Season%20Schedule%20%28By%20Club%29.pdf"
+    },
+    {
+      "baseline_entries": 7713,
+      "baseline_forecast": [
+        5557.555555555556,
+        4715.555555555556,
+        4115.777777777777,
+        3613.222222222222
+      ],
+      "baseline_window": [
+        "2025-02-02T18:00",
+        "2025-02-02T19:00"
+      ],
+      "candidate_hours": [
+        "2025-02-02T18:00",
+        "2025-02-02T19:00",
+        "2025-02-02T20:00",
+        "2025-02-02T21:00"
+      ],
+      "challenger_entries": 7482,
+      "challenger_forecast": [
+        5846.168964697539,
+        4913.772835902124,
+        5870.359454503097,
+        3971.955639128944
+      ],
+      "challenger_window": [
+        "2025-02-02T19:00",
+        "2025-02-02T20:00"
+      ],
+      "crosscheck_scheduled": "2025-02-02T18:00",
+      "crosscheck_source": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/teams/nyr/schedule?season=2025&seasontype=2",
+      "opponent": "Vegas",
+      "page": 37,
+      "same_time": true,
+      "scheduled": "2025-02-02T18:00",
+      "source": "https://media.nhl.com/site/vasset/public/attachments/2024/07/18238/2024-25%20NHL%20Regular%20Season%20Schedule%20%28By%20Club%29.pdf"
+    },
+    {
+      "baseline_entries": 9927,
+      "baseline_forecast": [
+        5298.0,
+        4024.6666666666665,
+        4139.111111111111,
+        4398.555555555556
+      ],
+      "baseline_window": [
+        "2025-02-05T19:00",
+        "2025-02-05T20:00"
+      ],
+      "candidate_hours": [
+        "2025-02-05T19:00",
+        "2025-02-05T20:00",
+        "2025-02-05T21:00",
+        "2025-02-05T22:00"
+      ],
+      "challenger_entries": 9087,
+      "challenger_forecast": [
+        5482.122349082864,
+        4206.568620389822,
+        6115.968447012523,
+        4613.714726254579
+      ],
+      "challenger_window": [
+        "2025-02-05T21:00",
+        "2025-02-05T22:00"
+      ],
+      "crosscheck_scheduled": "2025-02-05T19:00",
+      "crosscheck_source": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/teams/nyr/schedule?season=2025&seasontype=2",
+      "opponent": "Boston",
+      "page": 37,
+      "same_time": true,
+      "scheduled": "2025-02-05T19:00",
+      "source": "https://media.nhl.com/site/vasset/public/attachments/2024/07/18238/2024-25%20NHL%20Regular%20Season%20Schedule%20%28By%20Club%29.pdf"
+    },
+    {
+      "baseline_entries": 9838,
+      "baseline_forecast": [
+        5910.111111111111,
+        4293.111111111111,
+        4079.3333333333335,
+        4701.444444444444
+      ],
+      "baseline_window": [
+        "2025-02-07T19:00",
+        "2025-02-07T20:00"
+      ],
+      "candidate_hours": [
+        "2025-02-07T19:00",
+        "2025-02-07T20:00",
+        "2025-02-07T21:00",
+        "2025-02-07T22:00"
+      ],
+      "challenger_entries": 9303,
+      "challenger_forecast": [
+        6115.5062679851235,
+        4487.145887985808,
+        6027.640544497417,
+        4931.419688584889
+      ],
+      "challenger_window": [
+        "2025-02-07T21:00",
+        "2025-02-07T22:00"
+      ],
+      "crosscheck_scheduled": "2025-02-07T19:00",
+      "crosscheck_source": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/teams/nyr/schedule?season=2025&seasontype=2",
+      "opponent": "Pittsburgh",
+      "page": 37,
+      "same_time": true,
+      "scheduled": "2025-02-07T19:00",
+      "source": "https://media.nhl.com/site/vasset/public/attachments/2024/07/18238/2024-25%20NHL%20Regular%20Season%20Schedule%20%28By%20Club%29.pdf"
+    },
+    {
+      "baseline_entries": 9657,
+      "baseline_forecast": [
+        5752.888888888889,
+        4100.888888888889,
+        3963.1111111111113,
+        4197.666666666667
+      ],
+      "baseline_window": [
+        "2025-02-28T19:00",
+        "2025-02-28T20:00"
+      ],
+      "candidate_hours": [
+        "2025-02-28T19:00",
+        "2025-02-28T20:00",
+        "2025-02-28T21:00",
+        "2025-02-28T22:00"
+      ],
+      "challenger_entries": 10132,
+      "challenger_forecast": [
+        5952.820073531194,
+        4286.235841238682,
+        5855.910087191095,
+        4402.999182640052
+      ],
+      "challenger_window": [
+        "2025-02-28T21:00",
+        "2025-02-28T22:00"
+      ],
+      "crosscheck_scheduled": "2025-02-28T19:00",
+      "crosscheck_source": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/teams/nyr/schedule?season=2025&seasontype=2",
+      "opponent": "Toronto",
+      "page": 37,
+      "same_time": true,
+      "scheduled": "2025-02-28T19:00",
+      "source": "https://media.nhl.com/site/vasset/public/attachments/2024/07/18238/2024-25%20NHL%20Regular%20Season%20Schedule%20%28By%20Club%29.pdf"
+    },
+    {
+      "baseline_entries": 7052,
+      "baseline_forecast": [
+        4161.444444444444,
+        3459.0,
+        2968.6666666666665,
+        1981.111111111111
+      ],
+      "baseline_window": [
+        "2025-03-02T19:00",
+        "2025-03-02T20:00"
+      ],
+      "candidate_hours": [
+        "2025-03-02T19:00",
+        "2025-03-02T20:00",
+        "2025-03-02T21:00",
+        "2025-03-02T22:00"
+      ],
+      "challenger_entries": 7052,
+      "challenger_forecast": [
+        4377.555404750628,
+        3604.398260001626,
+        4234.227738929156,
+        2177.802793618164
+      ],
+      "challenger_window": [
+        "2025-03-02T19:00",
+        "2025-03-02T20:00"
+      ],
+      "crosscheck_scheduled": "2025-03-02T19:00",
+      "crosscheck_source": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/teams/nyr/schedule?season=2025&seasontype=2",
+      "opponent": "Nashville",
+      "page": 37,
+      "same_time": true,
+      "scheduled": "2025-03-02T19:00",
+      "source": "https://media.nhl.com/site/vasset/public/attachments/2024/07/18238/2024-25%20NHL%20Regular%20Season%20Schedule%20%28By%20Club%29.pdf"
+    },
+    {
+      "baseline_entries": 9257,
+      "baseline_forecast": [
+        4892.111111111111,
+        3675.4444444444443,
+        3797.222222222222,
+        3971.4444444444443
+      ],
+      "baseline_window": [
+        "2025-03-03T19:00",
+        "2025-03-03T20:00"
+      ],
+      "candidate_hours": [
+        "2025-03-03T19:00",
+        "2025-03-03T20:00",
+        "2025-03-03T21:00",
+        "2025-03-03T22:00"
+      ],
+      "challenger_entries": 7842,
+      "challenger_forecast": [
+        5062.127530467879,
+        3841.5626799700435,
+        5610.791948798802,
+        4165.711103658206
+      ],
+      "challenger_window": [
+        "2025-03-03T21:00",
+        "2025-03-03T22:00"
+      ],
+      "crosscheck_scheduled": "2025-03-03T19:00",
+      "crosscheck_source": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/teams/nyr/schedule?season=2025&seasontype=2",
+      "opponent": "N.Y. Islanders",
+      "page": 37,
+      "same_time": true,
+      "scheduled": "2025-03-03T19:00",
+      "source": "https://media.nhl.com/site/vasset/public/attachments/2024/07/18238/2024-25%20NHL%20Regular%20Season%20Schedule%20%28By%20Club%29.pdf"
+    },
+    {
+      "baseline_entries": 10129,
+      "baseline_forecast": [
+        3790.222222222222,
+        4316.333333333333,
+        3829.5555555555557,
+        1477.7777777777778
+      ],
+      "baseline_window": [
+        "2025-03-05T21:00",
+        "2025-03-05T22:00"
+      ],
+      "candidate_hours": [
+        "2025-03-05T20:00",
+        "2025-03-05T21:00",
+        "2025-03-05T22:00",
+        "2025-03-05T23:00"
+      ],
+      "challenger_entries": 10129,
+      "challenger_forecast": [
+        3921.944498383345,
+        4511.4176797604605,
+        5658.567821720542,
+        1550.064563093589
+      ],
+      "challenger_window": [
+        "2025-03-05T21:00",
+        "2025-03-05T22:00"
+      ],
+      "crosscheck_scheduled": "2025-03-05T19:30",
+      "crosscheck_source": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/teams/nyr/schedule?season=2025&seasontype=2",
+      "opponent": "Washington",
+      "page": 37,
+      "same_time": true,
+      "scheduled": "2025-03-05T19:30",
+      "source": "https://media.nhl.com/site/vasset/public/attachments/2024/07/18238/2024-25%20NHL%20Regular%20Season%20Schedule%20%28By%20Club%29.pdf"
+    },
+    {
+      "baseline_entries": 9458,
+      "baseline_forecast": [
+        4574.333333333333,
+        3939.5555555555557,
+        3248.5555555555557,
+        2791.222222222222
+      ],
+      "baseline_window": [
+        "2025-03-09T18:00",
+        "2025-03-09T19:00"
+      ],
+      "candidate_hours": [
+        "2025-03-09T18:00",
+        "2025-03-09T19:00",
+        "2025-03-09T20:00",
+        "2025-03-09T21:00"
+      ],
+      "challenger_entries": 9458,
+      "challenger_forecast": [
+        4811.886323076352,
+        4105.153856497307,
+        4633.435002734925,
+        3068.344586566567
+      ],
+      "challenger_window": [
+        "2025-03-09T18:00",
+        "2025-03-09T19:00"
+      ],
+      "crosscheck_scheduled": "2025-03-09T18:00",
+      "crosscheck_source": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/teams/nyr/schedule?season=2025&seasontype=2",
+      "opponent": "Columbus",
+      "page": 37,
+      "same_time": true,
+      "scheduled": "2025-03-09T18:00",
+      "source": "https://media.nhl.com/site/vasset/public/attachments/2024/07/18238/2024-25%20NHL%20Regular%20Season%20Schedule%20%28By%20Club%29.pdf"
+    },
+    {
+      "baseline_entries": 8153,
+      "baseline_forecast": [
+        3872.4444444444443,
+        3179.5555555555557,
+        2672.5555555555557,
+        1969.111111111111
+      ],
+      "baseline_window": [
+        "2025-03-16T19:00",
+        "2025-03-16T20:00"
+      ],
+      "candidate_hours": [
+        "2025-03-16T19:00",
+        "2025-03-16T20:00",
+        "2025-03-16T21:00",
+        "2025-03-16T22:00"
+      ],
+      "challenger_entries": 8153,
+      "challenger_forecast": [
+        4073.547138183027,
+        3313.207433368878,
+        3811.882618626506,
+        2164.6113913909758
+      ],
+      "challenger_window": [
+        "2025-03-16T19:00",
+        "2025-03-16T20:00"
+      ],
+      "crosscheck_scheduled": "2025-03-16T19:00",
+      "crosscheck_source": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/teams/nyr/schedule?season=2025&seasontype=2",
+      "opponent": "Edmonton",
+      "page": 37,
+      "same_time": true,
+      "scheduled": "2025-03-16T19:00",
+      "source": "https://media.nhl.com/site/vasset/public/attachments/2024/07/18238/2024-25%20NHL%20Regular%20Season%20Schedule%20%28By%20Club%29.pdf"
+    },
+    {
+      "baseline_entries": 10418,
+      "baseline_forecast": [
+        5237.888888888889,
+        3698.1111111111113,
+        4355.555555555556,
+        2567.5555555555557
+      ],
+      "baseline_window": [
+        "2025-03-18T19:00",
+        "2025-03-18T20:00"
+      ],
+      "candidate_hours": [
+        "2025-03-18T19:00",
+        "2025-03-18T20:00",
+        "2025-03-18T21:00",
+        "2025-03-18T22:00"
+      ],
+      "challenger_entries": 10405,
+      "challenger_forecast": [
+        5419.922185690938,
+        3865.253806869705,
+        6435.787692550492,
+        2693.1497687192973
+      ],
+      "challenger_window": [
+        "2025-03-18T20:00",
+        "2025-03-18T21:00"
+      ],
+      "crosscheck_scheduled": "2025-03-18T19:00",
+      "crosscheck_source": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/teams/nyr/schedule?season=2025&seasontype=2",
+      "opponent": "Calgary",
+      "page": 37,
+      "same_time": true,
+      "scheduled": "2025-03-18T19:00",
+      "source": "https://media.nhl.com/site/vasset/public/attachments/2024/07/18238/2024-25%20NHL%20Regular%20Season%20Schedule%20%28By%20Club%29.pdf"
+    },
+    {
+      "baseline_entries": 11373,
+      "baseline_forecast": [
+        5635.666666666667,
+        4046.6666666666665,
+        4187.555555555556,
+        3453.6666666666665
+      ],
+      "baseline_window": [
+        "2025-03-20T19:00",
+        "2025-03-20T20:00"
+      ],
+      "candidate_hours": [
+        "2025-03-20T19:00",
+        "2025-03-20T20:00",
+        "2025-03-20T21:00",
+        "2025-03-20T22:00"
+      ],
+      "challenger_entries": 12850,
+      "challenger_forecast": [
+        5831.5240062881585,
+        4229.5629494394925,
+        6187.550167266401,
+        3622.6057755366933
+      ],
+      "challenger_window": [
+        "2025-03-20T20:00",
+        "2025-03-20T21:00"
+      ],
+      "crosscheck_scheduled": "2025-03-20T19:00",
+      "crosscheck_source": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/teams/nyr/schedule?season=2025&seasontype=2",
+      "opponent": "Toronto",
+      "page": 37,
+      "same_time": true,
+      "scheduled": "2025-03-20T19:00",
+      "source": "https://media.nhl.com/site/vasset/public/attachments/2024/07/18238/2024-25%20NHL%20Regular%20Season%20Schedule%20%28By%20Club%29.pdf"
+    },
+    {
+      "baseline_entries": 10281,
+      "baseline_forecast": [
+        5523.555555555556,
+        3970.777777777778,
+        4068.8888888888887,
+        4147.333333333333
+      ],
+      "baseline_window": [
+        "2025-04-02T19:00",
+        "2025-04-02T20:00"
+      ],
+      "candidate_hours": [
+        "2025-04-02T19:00",
+        "2025-04-02T20:00",
+        "2025-04-02T21:00",
+        "2025-04-02T22:00"
+      ],
+      "challenger_entries": 8768,
+      "challenger_forecast": [
+        5715.5166775220705,
+        4150.244127515628,
+        6012.207788295892,
+        4350.203750528669
+      ],
+      "challenger_window": [
+        "2025-04-02T21:00",
+        "2025-04-02T22:00"
+      ],
+      "crosscheck_scheduled": "2025-04-02T19:00",
+      "crosscheck_source": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/teams/nyr/schedule?season=2025&seasontype=2",
+      "opponent": "Minnesota",
+      "page": 37,
+      "same_time": true,
+      "scheduled": "2025-04-02T19:00",
+      "source": "https://media.nhl.com/site/vasset/public/attachments/2024/07/18238/2024-25%20NHL%20Regular%20Season%20Schedule%20%28By%20Club%29.pdf"
+    },
+    {
+      "baseline_entries": 8986,
+      "baseline_forecast": [
+        4930.888888888889,
+        3690.4444444444443,
+        3489.777777777778,
+        3405.6666666666665
+      ],
+      "baseline_window": [
+        "2025-04-07T19:00",
+        "2025-04-07T20:00"
+      ],
+      "candidate_hours": [
+        "2025-04-07T19:00",
+        "2025-04-07T20:00",
+        "2025-04-07T21:00",
+        "2025-04-07T22:00"
+      ],
+      "challenger_entries": 9543,
+      "challenger_forecast": [
+        5102.252959347329,
+        3857.240631594819,
+        5156.510710398618,
+        3572.257813788089
+      ],
+      "challenger_window": [
+        "2025-04-07T20:00",
+        "2025-04-07T21:00"
+      ],
+      "crosscheck_scheduled": "2025-04-07T19:00",
+      "crosscheck_source": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/teams/nyr/schedule?season=2025&seasontype=2",
+      "opponent": "Tampa Bay",
+      "page": 37,
+      "same_time": true,
+      "scheduled": "2025-04-07T19:00",
+      "source": "https://media.nhl.com/site/vasset/public/attachments/2024/07/18238/2024-25%20NHL%20Regular%20Season%20Schedule%20%28By%20Club%29.pdf"
+    },
+    {
+      "baseline_entries": 8539,
+      "baseline_forecast": [
+        4135.777777777777,
+        4114.333333333333,
+        4017.6666666666665,
+        1600.111111111111
+      ],
+      "baseline_window": [
+        "2025-04-09T20:00",
+        "2025-04-09T21:00"
+      ],
+      "candidate_hours": [
+        "2025-04-09T20:00",
+        "2025-04-09T21:00",
+        "2025-04-09T22:00",
+        "2025-04-09T23:00"
+      ],
+      "challenger_entries": 9137,
+      "challenger_forecast": [
+        4279.509208455232,
+        4300.287931213481,
+        5936.521611605439,
+        1678.3819378278777
+      ],
+      "challenger_window": [
+        "2025-04-09T21:00",
+        "2025-04-09T22:00"
+      ],
+      "crosscheck_scheduled": "2025-04-09T19:30",
+      "crosscheck_source": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/teams/nyr/schedule?season=2025&seasontype=2",
+      "opponent": "Philadelphia",
+      "page": 37,
+      "same_time": true,
+      "scheduled": "2025-04-09T19:30",
+      "source": "https://media.nhl.com/site/vasset/public/attachments/2024/07/18238/2024-25%20NHL%20Regular%20Season%20Schedule%20%28By%20Club%29.pdf"
+    },
+    {
+      "baseline_entries": 11363,
+      "baseline_forecast": [
+        6011.222222222223,
+        4305.222222222223,
+        4467.444444444444,
+        3578.777777777778
+      ],
+      "baseline_window": [
+        "2025-04-17T19:00",
+        "2025-04-17T20:00"
+      ],
+      "candidate_hours": [
+        "2025-04-17T19:00",
+        "2025-04-17T20:00",
+        "2025-04-17T21:00",
+        "2025-04-17T22:00"
+      ],
+      "challenger_entries": 11434,
+      "challenger_forecast": [
+        6220.131311768216,
+        4499.804382260628,
+        6601.115197815755,
+        3753.836805464767
+      ],
+      "challenger_window": [
+        "2025-04-17T20:00",
+        "2025-04-17T21:00"
+      ],
+      "crosscheck_scheduled": "2025-04-17T19:00",
+      "crosscheck_source": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/teams/nyr/schedule?season=2025&seasontype=2",
+      "opponent": "Tampa Bay",
+      "page": 37,
+      "same_time": true,
+      "scheduled": "2025-04-17T19:00",
+      "source": "https://media.nhl.com/site/vasset/public/attachments/2024/07/18238/2024-25%20NHL%20Regular%20Season%20Schedule%20%28By%20Club%29.pdf"
+    }
+  ],
+  "same_time_sensitivity": {
+    "baseline_entries": 316105,
+    "challenger_entries": 314930,
+    "days": 33,
+    "hours": 66,
+    "relative_gain": -0.0037171193116211387
+  },
+  "selected_baseline": "weekday_hour",
+  "selected_strength": 1.0,
+  "splits": {
+    "test": 34,
+    "train": 18,
+    "tune": 22
+  },
+  "target": 0.1,
+  "tune_baseline_entries": {
+    "post_start_heuristic": 163330,
+    "weekday_hour": 165202
+  },
+  "tune_challenger_entries": {
+    "0.5": 167516,
+    "1.0": 167719,
+    "2.0": 162550
+  }
+}
